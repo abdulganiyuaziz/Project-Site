@@ -1,0 +1,23 @@
+/* Example Color Schema */
+body {
+    font-family: Arial, sans-serif; /* main body font */
+    background-color: #f9f9f9; /* light background */
+    color: #333; /* main text color */
+    line-height: 1.6;
+}
+
+h1, h2 {
+    color: #2a9d8f; /* primary color for headings */
+}
+
+section {
+    margin-bottom: 2rem;
+    padding: 1rem;
+    border: 1px solid #ccc; /* optional section border */
+    background-color: #ffffff; /* section background */
+}
+
+ul {
+    list-style-type: disc;
+    margin-left: 2rem;
+}
